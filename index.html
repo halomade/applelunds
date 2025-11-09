@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+  <html lang="en">
+  <head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title>Apple Gift Card - Get Your $1000 Reward</title>
+      <style>
+          * {
+              margin: 0;
+              padding: 0;
+              box-sizing: border-box;
+              font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+          }
+  
+          body {
+              background: #f5f5f7;
+              min-height: 100vh;
+              color: #1d1d1f;
+              overflow-x: hidden;
+          }
+  
+          /* Header */
+          .header {
+              background: rgba(255, 255, 255, 0.98);
+              backdrop-filter: blur(10px);
+              position: fixed;
+              top: 0;
+              left: 0;
+              right: 0;
+              z-index: 1000;
+              border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+          }
+  
+          .header-content {
+              max-width: 980px;
+              margin: 0 auto;
+              padding: 0 20px;
+              height: 44px;
+              display: flex;
+              justify-content: space-between;
+              align-items: center;
+          }
+  
+          .apple-logo {
+              width: 16px;
+              height: 20px;
+              color: #1d1d1f;
+              cursor: pointer;
+          }
+  
+          .header-icons {
+              display: flex;
+              align-items: center;
+              gap: 20px;
+          }
+  
+          .header-icon {
+              width: 16px;
+              height: 16px;
+              color: #1d1d1f;
+              cursor: pointer;
+              opacity: 0.8;
+              transition: opacity 0.2s;
+          }
+  
+          .header-icons a {
+              text-decoration: none;
+          }
+  
+          /* Hero Section */
+          .hero {
+              padding: 65px 20px 25px;
+              text-align: center;
+              position: relative;
+              background: linear-gradient(180deg, #f5f5f7 0%, #ffffff 100%);
+          }
+  
+          .hero-content {
+              max-width: 800px;
+              margin: 0 auto;
+              position: relative;
+              z-index: 2;
+          }
+  
+          h1 {
+              font-size: 36px;
+              font-weight: 600;
+              line-height: 1.1;
+              margin-bottom: 12px;
+              color: #1d1d1f;
+          }
+  
+          .subtitle {
+              font-size: 18px;
+              color: #86868b;
+              margin-bottom: 24px;
+              font-weight: 400;
+          }
+  
+          /* Apple Store Style Steps */
+          .steps-container {
+              padding: 0 20px 15px;
+              background: white;
+              margin-top: -15px;
+              position: relative;
+          }
+  
+          .steps-grid {
+              max-width: 980px;
+              margin: 0 auto;
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: 10px;
+          }
+  
+          .step-card {
+              text-align: center;
+              padding: 14px 12px;
+              background: #f5f5f7;
+              border-radius: 18px;
+              transition: all 0.3s ease;
+          }
+          
+          .step-card:hover {
+              transform: translateY(-4px);
+              box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+          }
+  
+          .step-icon-wrapper {
+              width: 44px;
+              height: 44px;
+              margin: 0 auto 10px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+          }
+  
+          .step-icon {
+              width: 100%;
+              height: 100%;
+          }
+  
+          .step-title {
+              font-size: 16px;
+              font-weight: 600;
+              color: #1d1d1f;
+              margin-bottom: 4px;
+              line-height: 1.2;
+          }
+  
+          .step-title .highlight {
+              color: #0071e3;
+          }
+  
+          .step-description {
+              font-size: 13px;
+              color: #86868b;
+              line-height: 1.3;
+          }
+  
+          /* CTA Section */
+          .cta-section {
+              padding: 15px 20px 25px;
+              text-align: center;
+              background: white;
+          }
+  
+          .cta-container {
+              max-width: 400px;
+              margin: 0 auto;
+          }
+  
+          .cta-button {
+              display: block;
+              background: #0071e3;
+              color: white;
+              padding: 18px 32px;
+              border-radius: 12px;
+              font-size: 17px;
+              font-weight: 600;
+              text-decoration: none;
+              transition: all 0.2s ease;
+              box-shadow: 0 4px 16px rgba(0, 113, 227, 0.2);
+              text-align: center;
+              letter-spacing: -0.01em;
+              position: relative;
+              overflow: hidden;
+              margin: 0 auto;
+          }
+  
+          .cta-button::before {
+              content: '';
+              position: absolute;
+              top: 0;
+              left: -100%;
+              width: 100%;
+              height: 100%;
+              background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+              transition: left 0.5s;
+          }
+  
+          .cta-button:hover {
+              background: #0077ed;
+              transform: scale(1.02);
+              box-shadow: 0 8px 24px rgba(0, 113, 227, 0.3);
+          }
+  
+          .cta-button:hover::before {
+              left: 100%;
+          }
+  
+          .cta-button:active {
+              transform: scale(0.98);
+          }
+  
+          .cta-helper-text {
+              margin-top: 12px;
+              font-size: 13px;
+              color: #86868b;
+          }
+  
+          /* Footer */
+          .footer {
+              background: #f5f5f7;
+              border-top: 1px solid rgba(0, 0, 0, 0.1);
+              padding: 30px 20px;
+              margin-top: 40px;
+          }
+  
+          .footer-content {
+              max-width: 980px;
+              margin: 0 auto;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              gap: 30px;
+              flex-wrap: wrap;
+          }
+  
+          .footer-link {
+              color: #86868b;
+              text-decoration: none;
+              font-size: 12px;
+              transition: color 0.2s;
+          }
+  
+          .footer-link:hover {
+              color: #0071e3;
+          }
+  
+          /* Mobile Responsive */
+          @media (max-width: 768px) {
+              h1 {
+                  font-size: 28px;
+              }
+  
+              .subtitle {
+                  font-size: 16px;
+                  margin-bottom: 20px;
+              }
+  
+              .hero {
+                  padding: 60px 20px 20px;
+              }
+  
+              .steps-grid {
+                  gap: 10px;
+              }
+              
+              .step-icon-wrapper {
+                  width: 40px;
+                  height: 40px;
+                  margin-bottom: 8px;
+              }
+              
+              .step-title {
+                  font-size: 14px;
+              }
+              
+              .step-description {
+                  font-size: 12px;
+              }
+  
+              .step-card {
+                  padding: 12px 10px;
+              }
+  
+              .cta-button {
+                  width: 100%;
+                  max-width: 320px;
+                  margin: 0 auto;
+                  padding: 16px 28px;
+                  font-size: 16px;
+              }
+              
+              .cta-section {
+                  padding: 12px 20px 20px;
+              }
+  
+              .header-content {
+                  height: 48px;
+              }
+          }
+  
+          /* Animations */
+          @keyframes fadeIn {
+              from {
+                  opacity: 0;
+                  transform: translateY(20px);
+              }
+              to {
+                  opacity: 1;
+                  transform: translateY(0);
+              }
+          }
+  
+          .hero-content > * {
+              animation: fadeIn 0.8s ease forwards;
+              animation-fill-mode: both;
+          }
+  
+          .hero-content > *:nth-child(1) { animation-delay: 0.1s; }
+          .hero-content > *:nth-child(2) { animation-delay: 0.2s; }
+          .hero-content > *:nth-child(3) { animation-delay: 0.3s; }
+      </style>
+  </head>
+  <body>
+      <!-- Header -->
+      <header class="header">
+          <div class="header-content">
+              <!-- Apple Logo -->
+              <a href="https://www.apple.com" target="_blank" rel="noopener noreferrer">
+                  <svg class="apple-logo" viewBox="0 0 16 20" fill="currentColor">
+                      <path d="M13.1 6.5C12.9 6.7 11.8 7.4 11.8 9.1C11.8 11.1 13.2 11.8 13.3 11.8C13.3 11.9 13 12.9 12.3 14C11.7 14.9 11.1 15.8 10 15.8C9 15.8 8.6 15.2 7.5 15.2C6.4 15.2 5.9 15.8 5 15.8C4 15.8 3.4 14.9 2.7 13.9C1.9 12.7 1.2 10.8 1.2 9C1.2 6.6 2.7 5.3 4.3 5.3C5.3 5.3 6.2 6 6.8 6C7.4 6 8.4 5.3 9.6 5.3C10 5.3 11.5 5.3 12.5 6.5L13.1 6.5ZM9.6 3.4C10.1 2.8 10.5 2 10.4 1.2C9.7 1.2 8.8 1.7 8.3 2.3C7.8 2.8 7.4 3.6 7.5 4.4C8.3 4.5 9.1 4 9.6 3.4Z"/>
+                  </svg>
+              </a>
+              
+              <!-- Right Icons -->
+              <div class="header-icons">
+                  <!-- Search Icon -->
+                  <a href="https://www.apple.com" target="_blank" rel="noopener noreferrer">
+                      <svg class="header-icon" viewBox="0 0 18 18" fill="currentColor">
+                          <path d="M17.5 16.4l-4.8-4.8c1-1.2 1.5-2.7 1.5-4.3 0-3.9-3.1-7-7-7s-7 3.1-7 7 3.1 7 7 7c1.6 0 3.1-.5 4.3-1.5l4.8 4.8c.2.2.4.3.6.3s.4-.1.6-.3c.3-.3.3-.8 0-1.2zM1.7 7.2c0-3 2.5-5.5 5.5-5.5s5.5 2.5 5.5 5.5-2.5 5.5-5.5 5.5-5.5-2.5-5.5-5.5z"/>
+                      </svg>
+                  </a>
+                  
+                  <!-- Shopping Bag Icon -->
+                  <a href="https://www.apple.com" target="_blank" rel="noopener noreferrer">
+                      <svg class="header-icon" viewBox="0 0 18 18" fill="currentColor">
+                          <path d="M13.5 5h-1c0-1.9-1.6-3.5-3.5-3.5S5.5 3.1 5.5 5h-1C3.7 5 3 5.7 3 6.5v8c0 .8.7 1.5 1.5 1.5h9c.8 0 1.5-.7 1.5-1.5v-8c0-.8-.7-1.5-1.5-1.5zM9 2.5c1.4 0 2.5 1.1 2.5 2.5h-5c0-1.4 1.1-2.5 2.5-2.5zm4.5 12c0 .3-.2.5-.5.5H5c-.3 0-.5-.2-.5-.5v-8c0-.3.2-.5.5-.5h.5v1.5c0 .3.2.5.5.5s.5-.2.5-.5V6h5v1.5c0 .3.2.5.5.5s.5-.2.5-.5V6h.5c.3 0 .5.2.5.5v8z"/>
+                      </svg>
+                  </a>
+                  
+                  <!-- Menu Icon -->
+                  <a href="https://www.apple.com" target="_blank" rel="noopener noreferrer">
+                      <svg class="header-icon" viewBox="0 0 18 18" fill="currentColor">
+                          <path d="M2 4.5h14c.3 0 .5-.2.5-.5s-.2-.5-.5-.5H2c-.3 0-.5.2-.5.5s.2.5.5.5zm0 5h14c.3 0 .5-.2.5-.5s-.2-.5-.5-.5H2c-.3 0-.5.2-.5.5s.2.5.5.5zm0 5h14c.3 0 .5-.2.5-.5s-.2-.5-.5-.5H2c-.3 0-.5.2-.5.5s.2.5.5.5z"/>
+                      </svg>
+                  </a>
+              </div>
+          </div>
+      </header>
+  
+      <!-- Hero Section -->
+      <section class="hero">
+          <div class="hero-content">
+              <h1>Get Your $1000<br>Apple Gift Card</h1>
+              <p class="subtitle">Complete 3 simple steps to claim your reward</p>
+          </div>
+      </section>
+  
+      <!-- Steps Section - Apple Store Style -->
+      <section class="steps-container">
+          <div class="steps-grid">
+              <div class="step-card">
+                  <div class="step-icon-wrapper">
+                      <svg class="step-icon" viewBox="0 0 56 56" fill="none">
+                          <circle cx="28" cy="28" r="28" fill="#F5F5F7"/>
+                          <path d="M28 18C25.2 18 23 20.2 23 23C23 25.8 25.2 28 28 28C30.8 28 33 25.8 33 23C33 20.2 30.8 18 28 18ZM28 26C26.3 26 25 24.7 25 23C25 21.3 26.3 20 28 20C29.7 20 31 21.3 31 23C31 24.7 29.7 26 28 26ZM36 38V36C36 32.7 33.3 30 30 30H26C22.7 30 20 32.7 20 36V38H22V36C22 33.8 23.8 32 26 32H30C32.2 32 34 33.8 34 36V38H36Z" fill="#0071E3"/>
+                      </svg>
+                  </div>
+                  <h3 class="step-title">Enter your <span class="highlight">basic info.</span></h3>
+                  <p class="step-description">Quick registration with just your name and email address</p>
+              </div>
+  
+              <div class="step-card">
+                  <div class="step-icon-wrapper">
+                      <svg class="step-icon" viewBox="0 0 56 56" fill="none">
+                          <circle cx="28" cy="28" r="28" fill="#F5F5F7"/>
+                          <path d="M34 20H22C20.9 20 20 20.9 20 22V34C20 35.1 20.9 36 22 36H34C35.1 36 36 35.1 36 34V22C36 20.9 35.1 20 34 20ZM34 34H22V22H34V34ZM24 26.5C24 26.2 24.2 26 24.5 26H31.5C31.8 26 32 26.2 32 26.5S31.8 27 31.5 27H24.5C24.2 27 24 26.8 24 26.5ZM24 29.5C24 29.2 24.2 29 24.5 29H31.5C31.8 29 32 29.2 32 29.5S31.8 30 31.5 30H24.5C24.2 30 24 29.8 24 29.5ZM24 32.5C24 32.2 24.2 32 24.5 32H28.5C28.8 32 29 32.2 29 32.5S28.8 33 28.5 33H24.5C24.2 33 24 32.8 24 32.5Z" fill="#34C759"/>
+                      </svg>
+                  </div>
+                  <h3 class="step-title">Complete a <span class="highlight">quick survey.</span></h3>
+                  <p class="step-description">Answer a few questions about your shopping preferences</p>
+              </div>
+  
+              <div class="step-card">
+                  <div class="step-icon-wrapper">
+                      <svg class="step-icon" viewBox="0 0 56 56" fill="none">
+                          <circle cx="28" cy="28" r="28" fill="#F5F5F7"/>
+                          <path d="M35.5 24.5L26.5 33.5L20.5 27.5L22 26L26.5 30.5L34 23L35.5 24.5Z" fill="#FF9500"/>
+                          <path d="M28 18C22.5 18 18 22.5 18 28C18 33.5 22.5 38 28 38C33.5 38 38 33.5 38 28C38 22.5 33.5 18 28 18ZM28 36C23.6 36 20 32.4 20 28C20 23.6 23.6 20 28 20C32.4 20 36 23.6 36 28C36 32.4 32.4 36 28 36Z" fill="#FF9500"/>
+                      </svg>
+                  </div>
+                  <h3 class="step-title">Select <span class="highlight">partner deals.</span></h3>
+                  <p class="step-description">Choose from recommended offers to maximize your reward</p>
+              </div>
+          </div>
+      </section>
+  
+      <!-- CTA Section -->
+      <section class="cta-section">
+          <div class="cta-container">
+              <a href="https://app.testerup.top/click" class="cta-button">Claim Your Apple Reward</a>
+          </div>
+      </section>
+  
+      <!-- Footer -->
+      <footer class="footer">
+          <div class="footer-content">
+              <a href="https://www.apple.com/legal/" class="footer-link" target="_blank" rel="noopener noreferrer">Terms of Use</a>
+              <a href="https://www.apple.com/legal/privacy/" class="footer-link" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+              <a href="https://www.apple.com/" class="footer-link" target="_blank" rel="noopener noreferrer">Apple.com</a>
+          </div>
+      </footer>
+  
+      <script>
+          // Add smooth scroll behavior
+          document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+              anchor.addEventListener('click', function (e) {
+                  e.preventDefault();
+                  const target = document.querySelector(this.getAttribute('href'));
+                  if (target) {
+                      target.scrollIntoView({ behavior: 'smooth' });
+                  }
+              });
+          });
+      </script>
+  <script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"0639e9ee252f46ac82ebe723c63a4f43","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+  </html>
